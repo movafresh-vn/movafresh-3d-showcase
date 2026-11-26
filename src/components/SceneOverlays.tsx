@@ -58,13 +58,13 @@ export function SceneOverlays({
         className="min-h-screen flex items-center pt-24 pb-16 px-4 sm:px-8 max-w-7xl mx-auto"
       >
         <div className="grid lg:grid-cols-12 gap-8 w-full items-center">
-          <div className="lg:col-span-6 pointer-events-auto space-y-5">
+          <div className="lg:col-span-5 pointer-events-auto space-y-5">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#FEEFDC] border border-[#F89122]/40 px-3.5 py-1.5 text-xs font-extrabold text-[#8F4308] shadow-sm">
               <Snowflake className="w-3.5 h-3.5 text-[#F25A29]" />
               CHUỖI LẠNH 0°C – 4°C • ĐẮK LẮK → TP.HCM EXPRESS 24–36H
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-[50px] font-bold tracking-[-0.025em] leading-[1.06] text-[#543F18]">
+            <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-[-0.025em] leading-[1.08] text-[#543F18]">
               Nông sản Đắk Lắk sơ chế chuẩn — Giữ lạnh{' '}
               <span className="text-[#087A4D]">0–4°C</span> giao tận bếp TP.HCM trong{' '}
               <span className="text-[#B93B12]">24–36h</span>
@@ -120,7 +120,7 @@ export function SceneOverlays({
           </div>
 
           {/* Cột phải trống để mô hình 3D Hộp giữ lạnh hiển thị trọn vẹn + badge chỉ dẫn góc dưới */}
-          <div className="lg:col-span-6 hidden lg:flex flex-col items-end justify-end h-[460px]">
+          <div className="lg:col-span-7 hidden lg:flex flex-col items-end justify-end h-[460px]">
             <div className="pointer-events-auto glass-cream rounded-2xl px-4 py-2.5 text-xs font-semibold text-[#543F18] flex items-center gap-2.5 shadow-sm">
               <span className="w-2.5 h-2.5 rounded-full bg-[#0B9C63] animate-pulse" />
               <span>
@@ -455,7 +455,7 @@ export function SceneOverlays({
         className="min-h-[92vh] flex items-center py-20 px-4 sm:px-8 max-w-7xl mx-auto"
       >
         <div className="grid lg:grid-cols-12 gap-8 w-full items-center">
-          <div className="lg:col-span-7 pointer-events-auto rounded-3xl bg-[#543F18] text-[#F9F7EC] p-7 sm:p-10 shadow-2xl border border-[#F89122]/30 space-y-6">
+          <div className="lg:col-span-6 pointer-events-auto rounded-3xl bg-[#543F18] text-[#F9F7EC] p-7 sm:p-9 shadow-2xl border border-[#F89122]/30 space-y-6">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#F89122]/20 border border-[#F89122]/40 px-3.5 py-1.5 text-xs font-extrabold text-[#F89122]">
               <ShieldCheck className="w-4 h-4" />
               SẴN SÀNG TRONG CĂN BẾP CỦA BẠN
@@ -509,7 +509,7 @@ export function SceneOverlays({
             </p>
           </div>
 
-          <div className="lg:col-span-5" />
+          <div className="lg:col-span-6" />
         </div>
       </section>
     </div>
