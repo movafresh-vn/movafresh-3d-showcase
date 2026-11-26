@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+/*
+ * MOVA FRESH design tokens — đồng bộ trực tiếp từ movafresh-web/src/assets/styles/tokens.css
+ * Chuẩn Figma: cam #F89122, cam-đỏ #F25A29, xanh #0B9C63, nâu #543F18, kem #F9F7EC.
+ */
+:root {
+  --green: #0B9C63;
+  --orange: #F89122;
+  --red-orange: #F25A29;
+  --brown: #543F18;
+  --brown-soft: rgba(84, 63, 24, 0.08);
+  --brown-line: rgba(84, 63, 24, 0.24);
+  --cream: #F9F7EC;
+  --surface: #F4F1E4;
+  --white: #FFFFFF;
+  --black: #000000;
+
+  /* Biến thể đậm đạt chuẩn tương phản AA (>= 4.5:1) với chữ trắng */
+  --green-d: #087A4D;
+  --green-dd: #065F3C;
+  --red-orange-d: #B93B12;
+  --red-orange-dd: #962F0D;
+
+  --ink: #543F18;
+  --ink-2: #5F4D28;
+  --muted: #74643F;
+  --faint: #8C7C5A;
+  --on-orange: #3A2A0C;
+  --line: #E4DDC6;
+  --line-2: #EFEADA;
+  --line-strong: #CFC6A8;
+
+  --green-soft: #E3F4EC;
+  --green-tint: #F1F9F4;
+  --green-line: #BFE3D0;
+  --orange-soft: #FEEFDC;
+  --orange-ink: #8F4308;
+  --red-orange-soft: #FDE9E1;
+
+  --font: "Epilogue", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --r-card: 16px;
+  --r-ctl: 12px;
+  --r-pill: 999px;
+
+  --shadow-1: 0 1px 2px rgba(84, 63, 24, 0.08), 0 4px 14px rgba(84, 63, 24, 0.06);
+  --shadow-2: 0 12px 32px rgba(84, 63, 24, 0.14);
+}
+
+@layer base {
+  html {
+    font-family: var(--font);
+    color: var(--brown);
+    background-color: var(--cream);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: var(--cream);
+    color: var(--brown);
+  }
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle glass surfaces adhering to Mova Fresh palette */
+.glass-cream {
+  background: rgba(249, 247, 236, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(228, 221, 198, 0.85);
+}
+
+.glass-dark-warm {
+  background: rgba(58, 42, 12, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(248, 145, 34, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
